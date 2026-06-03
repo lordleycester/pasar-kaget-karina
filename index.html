@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karina's Pasar Kaget</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#items" class="brand">
+          <span class="brand-mark">PK</span>
+          <span id="brand-name">Karina's Pasar Kaget</span>
+        </a>
+        <a class="nav-cta" id="nav-contact" target="_blank" rel="noreferrer">Message Karina</a>
+      </nav>
+
+      <section class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Friends & family declutter sale</p>
+          <h1>Pre-loved finds looking for a new home.</h1>
+          <p class="hero-description">
+            Browse things I am ready to let go of: household pieces, books, clothes, tech, and other little treasures. Each listing has a photo, price, condition, and current availability.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#items">Browse items</a>
+            <a class="secondary-button" id="hero-contact" target="_blank" rel="noreferrer">Ask about an item</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="How it works">
+          <h2>How it works</h2>
+          <ol>
+            <li>Find something you like.</li>
+            <li>Message me with the item name.</li>
+            <li>We agree on pickup, handoff, or delivery.</li>
+          </ol>
+          <p id="pickup-note"></p>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="controls-section" id="items">
+        <div class="section-heading">
+          <p class="eyebrow">Current listings</p>
+          <h2 id="result-count">0 items found</h2>
+        </div>
+
+        <div class="controls" aria-label="Item filters">
+          <label class="search-field">
+            <span>Search items</span>
+            <input id="search" type="search" placeholder="Try chair, dress, books..." />
+          </label>
+
+          <div class="category-list" id="categories" role="list" aria-label="Categories"></div>
+
+          <label class="toggle">
+            <input id="available-only" type="checkbox" />
+            <span>Show available only</span>
+          </label>
+        </div>
+      </section>
+
+      <section class="item-grid" id="item-grid" aria-live="polite"></section>
+
+      <section class="empty-state" id="empty-state" hidden>
+        <h2>No matching items yet</h2>
+        <p>Try clearing a filter or searching for another category.</p>
+      </section>
+
+      <section class="update-guide" aria-labelledby="update-guide-title">
+        <div>
+          <p class="eyebrow">Easy to update</p>
+          <h2 id="update-guide-title">Add or edit listings in one file.</h2>
+        </div>
+        <p>
+          To update the shop, edit <code>src/items.js</code>. Add a new object to the <code>items</code> array with a title, category, price, status, condition, description, notes, and photo URL.
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

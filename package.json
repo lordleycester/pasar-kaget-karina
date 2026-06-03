@@ -1,0 +1,13 @@
+{
+  "name": "pasar-kaget-karina",
+  "version": "1.0.0",
+  "description": "A simple friends-and-family decluttering storefront.",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "check": "node --check src/main.js"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "type": "module"
+}
